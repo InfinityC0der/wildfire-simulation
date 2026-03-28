@@ -1,2 +1,3 @@
 # wildfire-simulation
 Interactive 2D and 3D wildfire simulation. The simulation uses cellular automata to model wildfire spread with a fire spread engine which calculates the ignition probability of each cell using terrain elevation, slope gradients, and wind vectors. Created for a class project from Multivariable Calculus in 12th grade. 
+Used Richard C. Rothermel's mathematical model for predicting wildfire spread as well as a sigmoid function-based model(By Rohit Ghosh, Jishnu Adhikary, and Rezki Chemlal from arxiv.org) for probabilistic fire spread in cellular automata to get an equation I could apply to my own simulation.
